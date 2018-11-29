@@ -14,20 +14,21 @@ More than how it looks.
 * Feedback - door opens, sound of me
 * Context: Place, time, and meaning.
 * Phases: How does the experience repeat itself.
+
 # UX 2: The Human Beings
 Users are human beings.
 
 * The current experience. Map it. Create Experience Map
 * The Research Items
-* Goals
-* Priorities
-* Tasks
-* Motivations
-* Barriers
-* Habits
-* Relationships
-* Tools
-* Environment
+* * Goals
+* * Priorities
+* * Tasks
+* * Motivations
+* * Barriers
+* * Habits
+* * Relationships
+* * Tools
+* * Environment
 * The Who: Don’t forget their human beings.
 * The Why: Users. Stakeholders. Vendors, etc. Not you, the designer.
 * The Data: What is the existing data, then gather new data.
