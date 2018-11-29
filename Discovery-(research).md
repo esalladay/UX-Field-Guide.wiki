@@ -1,13 +1,13 @@
-Discovery
-Overview
+# Discovery
+## Overview
 “These categories represent the different kinds of learning you need to do to understand a problem, frame it, and set a direction. They’re not linear, but interconnected.” - Dan Brown
 
-Process
+## Process
 Gather : new information
 Process : what you’ve learned
 Explore : different approaches
 Focus : on a particular approach
-Dan Brown Discovery Matrix
+## Dan Brown Discovery Matrix
 
 Double Diamond Model
 https://www.designcouncil.org.uk/news-opinion/design-process-what-double-diamond
