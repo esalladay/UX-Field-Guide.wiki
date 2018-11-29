@@ -9,13 +9,13 @@ Explore : different approaches
 Focus : on a particular approach
 ## Dan Brown Discovery Matrix
 
-Double Diamond Model
-https://www.designcouncil.org.uk/news-opinion/design-process-what-double-diamond
+* Double Diamond Model
+  https://www.designcouncil.org.uk/news-opinion/design-process-what-double-diamond
 
-How much time you have to gather information and explore ideas
+* How much time you have to gather information and explore ideas
 
-Which activities are appropriate
+* Which activities are appropriate
 
-How the activities will fit into the project schedule
+* How the activities will fit into the project schedule
 
-What you need to move forward”
+* What you need to move forward”
