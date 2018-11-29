@@ -50,10 +50,11 @@ Nothing is so perfect. It cannot be improved.
 * Future of:
 * * Industry
 * * Methods
-* * ## Tools
+* * Tools
 * * Types of Projects
 * * Benefit to Human Beings
-* * Tools
+
+# Tools
 Also too many to list. Thankfully, there is [UX Tools].
 
 # Resources
